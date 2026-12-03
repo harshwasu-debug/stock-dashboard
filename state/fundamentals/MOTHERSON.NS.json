@@ -1,17 +1,17 @@
 {
   "sector": "Consumer Cyclical",
   "industry": "Auto Parts",
-  "trailing_pe": 36.83259,
-  "forward_pe": 23.221548,
+  "trailing_pe": 37.321426,
+  "forward_pe": 23.529743,
   "roe": 0.11201,
   "debt_to_equity": 47.731,
   "profit_margin": 0.034140002,
   "revenue_growth": 0.268,
   "earnings_growth": 0.423,
   "dividend_yield": 0.3,
-  "market_cap": 1754162135040.0,
+  "market_cap": 1777443274752.0,
   "fifty_two_high": 173.27,
   "fifty_two_low": 102.82,
   "beta": 1.041,
-  "price_to_book": 3.8502462
+  "price_to_book": 3.9013464
 }
