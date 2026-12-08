@@ -2,7 +2,7 @@
   "TCS": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: fairly priced on earnings, highly profitable, low debt, more profitable than peers. Its sector is up 1.4% this month; the broader Nifty 50 is up 2.6%. News and events: mixed / neutral headlines.",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: fairly priced on earnings, highly profitable, low debt, more expensive than peers, more profitable than peers. Its sector is up 6.1% this month; the broader Nifty 50 is up 3.5%. Macro: Rupee strengthening (-1.5% / month) - hurts IT, helps importers.",
     "brief_source": "rule",
     "rsi": 50.0,
     "trend_up": false,
@@ -15,7 +15,7 @@
   "Vedanta": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, highly profitable, earnings growing fast, cheaper than peers, more profitable than peers, higher dividend yield than peers. Its sector is down 6.8% this month; the broader Nifty 50 is up 2.6%.",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, highly profitable, earnings growing fast, cheaper than peers, more profitable than peers, higher dividend yield than peers. Its sector is down 5.4% this month; the broader Nifty 50 is up 3.5%. Macro: Rupee strengthening (-1.5% / month) - hurts IT, helps importers.",
     "brief_source": "rule",
     "rsi": 50.0,
     "trend_up": false,
@@ -28,7 +28,7 @@
   "Samvardhana Motherson": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: fairly priced on earnings, low debt, earnings growing fast, cheaper than peers, more profitable than peers. Its sector is up 0.1% this month; the broader Nifty 50 is up 2.6%. News and events: mostly positive headlines (2 of 2).",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: fairly priced on earnings, low debt, earnings growing fast, cheaper than peers, more profitable than peers. Its sector is up 0.7% this month; the broader Nifty 50 is up 3.5%. News and events: mixed / neutral headlines. Macro: Rupee strengthening (-1.5% / month) - hurts IT, helps importers.",
     "brief_source": "rule",
     "rsi": 50.0,
     "trend_up": false,
@@ -41,7 +41,7 @@
   "Sterlite Technologies": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks expensive on earnings, highly profitable, low debt, earnings growing fast, more expensive than peers, more profitable than peers. Its sector is up 1.4% this month; the broader Nifty 50 is up 2.6%.",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks expensive on earnings, highly profitable, low debt, earnings growing fast, more expensive than peers, more profitable than peers. Its sector is up 6.1% this month; the broader Nifty 50 is up 3.5%. Macro: Rupee strengthening (-1.5% / month) - hurts IT, helps importers.",
     "brief_source": "rule",
     "rsi": 50.0,
     "trend_up": false,
@@ -54,7 +54,7 @@
   "NMDC": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, highly profitable, low debt, cheaper than peers, less profitable than peers, higher dividend yield than peers. Its sector is down 6.8% this month; the broader Nifty 50 is up 2.6%.",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, highly profitable, low debt, cheaper than peers, less profitable than peers, higher dividend yield than peers. Its sector is down 5.4% this month; the broader Nifty 50 is up 3.5%. Macro: Rupee strengthening (-1.5% / month) - hurts IT, helps importers.",
     "brief_source": "rule",
     "rsi": 50.0,
     "trend_up": false,
@@ -67,7 +67,7 @@
   "Power Finance Corp (PFC)": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, highly profitable, high debt - watch out, cheaper than peers, more profitable than peers, higher dividend yield than peers. Its sector is up 4.9% this month; the broader Nifty 50 is up 2.6%.",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, highly profitable, high debt - watch out, cheaper than peers, more profitable than peers, higher dividend yield than peers. Its sector is up 5.2% this month; the broader Nifty 50 is up 3.5%. Macro: Rupee strengthening (-1.5% / month) - hurts IT, helps importers.",
     "brief_source": "rule",
     "rsi": 50.0,
     "trend_up": false,
@@ -80,7 +80,7 @@
   "REC Ltd": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, high debt - watch out, earnings are shrinking, more profitable than peers, higher dividend yield than peers. Its sector is up 4.9% this month; the broader Nifty 50 is up 2.6%.",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: looks cheap on earnings, high debt - watch out, earnings are shrinking, more profitable than peers, higher dividend yield than peers. Its sector is up 5.2% this month; the broader Nifty 50 is up 3.5%. Macro: Rupee strengthening (-1.5% / month) - hurts IT, helps importers.",
     "brief_source": "rule",
     "rsi": 50.0,
     "trend_up": false,

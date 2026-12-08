@@ -1,17 +1,17 @@
 {
   "sector": "Technology",
   "industry": "Information Technology Services",
-  "trailing_pe": 18.677977,
-  "forward_pe": 16.592667,
+  "trailing_pe": 18.6955,
+  "forward_pe": 16.608234,
   "roe": 0.45573002,
   "debt_to_equity": 9.83,
   "profit_margin": 0.1822,
   "revenue_growth": 0.112,
   "earnings_growth": 0.15,
-  "dividend_yield": 1.89,
-  "market_cap": null,
+  "dividend_yield": 1.8,
+  "market_cap": 9649801658368.0,
   "fifty_two_high": 3350.0,
   "fifty_two_low": 1976.8,
   "beta": 0.066,
-  "price_to_book": 8.102437
+  "price_to_book": 8.11004
 }
