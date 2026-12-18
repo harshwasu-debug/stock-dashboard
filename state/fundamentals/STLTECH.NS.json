@@ -1,17 +1,17 @@
 {
   "sector": "Technology",
   "industry": "Communication Equipment",
-  "trailing_pe": 38.978184,
-  "forward_pe": 14.965425,
+  "trailing_pe": 38.679996,
+  "forward_pe": 14.850939,
   "roe": 0.2292,
   "debt_to_equity": 21.77,
   "profit_margin": 0.10593,
   "revenue_growth": 1.446,
   "earnings_growth": 116.0,
   "dividend_yield": 0.0,
-  "market_cap": 275638124544.0,
+  "market_cap": 273529487360.0,
   "fifty_two_high": 1051.1,
   "fifty_two_low": 84.6,
   "beta": 1.642,
-  "price_to_book": 6.064498
+  "price_to_book": 6.0181046
 }
