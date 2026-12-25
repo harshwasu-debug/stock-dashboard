@@ -2,13 +2,13 @@
   "TCS": {
     "tone": "bad",
     "sentence": "Downtrend and weak - better to WAIT / stay out until the trend turns up again.",
-    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: fairly priced on earnings, highly profitable, low debt, more profitable than peers. Its sector is down 1.9% this month; the broader Nifty 50 is down 2.1%. News and events: mixed / neutral headlines; earnings in about 19 days.",
+    "brief": "Downtrend and weak - better to WAIT / stay out until the trend turns up again. On the company: fairly priced on earnings, highly profitable, low debt, more profitable than peers. Its sector is down 1.9% this month; the broader Nifty 50 is down 2.1%. News and events: mixed / neutral headlines; earnings in about 18 days.",
     "brief_source": "rule",
     "rsi": 43.2,
     "trend_up": false,
     "last_close": 2474.9,
     "change_pct": -1.0,
-    "earnings_in_days": 19,
+    "earnings_in_days": 18,
     "play": {
       "entry": 2474.9,
       "stop": 2335.2,
@@ -31,7 +31,7 @@
     "trend_up": false,
     "last_close": 222.0,
     "change_pct": -0.36,
-    "earnings_in_days": 35,
+    "earnings_in_days": 34,
     "play": {
       "entry": 222.0,
       "stop": 210.73,
@@ -54,7 +54,7 @@
     "trend_up": true,
     "last_close": 164.0,
     "change_pct": -0.97,
-    "earnings_in_days": 48,
+    "earnings_in_days": 47,
     "play": {
       "entry": 164.0,
       "stop": 154.23,
@@ -100,7 +100,7 @@
     "trend_up": false,
     "last_close": 65.1,
     "change_pct": -0.52,
-    "earnings_in_days": 41,
+    "earnings_in_days": 40,
     "play": {
       "entry": 65.1,
       "stop": 63.17,
@@ -123,7 +123,7 @@
     "trend_up": false,
     "last_close": 304.8,
     "change_pct": -0.05,
-    "earnings_in_days": 42,
+    "earnings_in_days": 41,
     "play": {
       "entry": 304.8,
       "stop": 292.45,
@@ -146,7 +146,7 @@
     "trend_up": false,
     "last_close": 279.85,
     "change_pct": -0.9,
-    "earnings_in_days": 35,
+    "earnings_in_days": 34,
     "play": {
       "entry": 279.85,
       "stop": 267.44,
