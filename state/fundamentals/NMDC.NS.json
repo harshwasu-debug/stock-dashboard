@@ -1,17 +1,17 @@
 {
   "sector": "Basic Materials",
   "industry": "Steel",
-  "trailing_pe": 7.6745563,
-  "forward_pe": 6.3944354,
+  "trailing_pe": 7.394799,
+  "forward_pe": 6.1202292,
   "roe": 0.21441,
   "debt_to_equity": 19.795,
   "profit_margin": 0.22937,
   "revenue_growth": 0.041,
   "earnings_growth": -0.016,
-  "dividend_yield": 5.37,
-  "market_cap": 570149306368.0,
+  "dividend_yield": 5.4,
+  "market_cap": 550016122880.0,
   "fifty_two_high": 97.49,
-  "fifty_two_low": 64.32,
+  "fifty_two_low": 61.8,
   "beta": 0.657,
-  "price_to_book": 1.546699
+  "price_to_book": 1.4920816
 }

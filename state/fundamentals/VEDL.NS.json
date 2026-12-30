@@ -1,17 +1,17 @@
 {
   "sector": "Basic Materials",
   "industry": "Other Industrial Metals & Mining",
-  "trailing_pe": 7.821817,
-  "forward_pe": 5.8226976,
+  "trailing_pe": 7.4807296,
+  "forward_pe": 5.676216,
   "roe": 0.48202,
   "debt_to_equity": 134.123,
   "profit_margin": 0.22863,
   "revenue_growth": -0.342,
   "earnings_growth": 1.039,
-  "dividend_yield": 7.19,
-  "market_cap": 870770802688.0,
+  "dividend_yield": 7.17,
+  "market_cap": 848864870400.0,
   "fifty_two_high": 795.0,
-  "fifty_two_low": 218.4,
+  "fifty_two_low": 216.39,
   "beta": 0.42,
-  "price_to_book": 6.821867
+  "price_to_book": 6.6502495
 }
