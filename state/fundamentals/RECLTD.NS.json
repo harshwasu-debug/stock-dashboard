@@ -1,17 +1,17 @@
 {
   "sector": "Financial Services",
   "industry": "Credit Services",
-  "trailing_pe": 4.8505507,
-  "forward_pe": 4.3433723,
+  "trailing_pe": 4.8820133,
+  "forward_pe": 4.3715453,
   "roe": 0.16898,
   "debt_to_equity": 564.683,
   "profit_margin": 0.66909,
   "revenue_growth": -0.129,
   "earnings_growth": -0.212,
-  "dividend_yield": 5.09,
-  "market_cap": 730719649792.0,
+  "dividend_yield": 5.05,
+  "market_cap": 735459409920.0,
   "fifty_two_high": 387.8,
   "fifty_two_low": 271.35,
   "beta": 0.319,
-  "price_to_book": 0.76740986
+  "price_to_book": 0.7723876
 }
